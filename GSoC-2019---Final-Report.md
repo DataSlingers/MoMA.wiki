@@ -18,6 +18,8 @@
 
 Please refer to the Github pages of the repo. It contains detailed documentations of the functions and a couple of illustrative examples.
 
+https://banana1530.github.io/MoMA/
+
 ## TODO
 
 * Extend the package to allow more penalty choices and multivariate methods [**#52**](../issues/52), [**#19**](../issues/19) 
